@@ -65,4 +65,62 @@ function newarr(array) {
 }
 var myArray = [5, 8, 9, 7, 1];
 var newArray = newarr(myArray);
-console.log(newArray);  // [9, 7] (لأن 9 و 7 أكبر من 8)
+console.log(newArray);
+
+//This Length, That Value Given two numbers, return array of length num1 with each value num2. Print "Jinx!" if they are same.
+function newarray(num1, num2) {
+    var array = [];
+    for (var i = 0; i < num1; i++) {
+        array.push(num2);
+    }
+    if (num1 == num2) {
+        console.log("Jinx!");
+    }
+    return array;
+}
+
+newarray(4, 4); 
+
+//Fit the First Value Your function should accept an array. If value at [0] is greater than array’s length, 
+//print "Too big!"; if value at [0] is less than array’s length, print "Too small!"; otherwise print "Just right!".
+function valuearray(arr){
+    if (arr[0] > arr.length){
+        console.log ("Too big!");
+    }
+    else if (arr[0] < arr.length){
+        console.log("Too small!");
+    }
+    else {
+        console.log("Just right!");
+    }
+}
+valuearray([2,5]);
+
+//Fahrenheit to Celsius Kelvin wants to convert between temperature scales. 
+//Create fahrenheitToCelsius(fDegrees) that accepts a number of degrees in Fahrenheit and returns
+//the equivalent temperature as expressed in Celsius degrees. For review, Fahrenheit = (9/5 * Celsius) + 32.
+function fahrenheitToCelsius(fDegrees) {
+    var celsius = (fDegrees - 32) * 5 / 9;
+    return celsius;
+}
+console.log(fahrenheitToCelsius(32)); 
+console.log(fahrenheitToCelsius(40));
+
+//Celsius to Fahrenheit Create celsiusToFahrenheit(cDegrees) that accepts number of degrees Celsius,
+//and returns the equivalent temperature expressed in Fahrenheit degrees.
+function celsiusToFahrenheit(cDegrees) {
+    var fahrenheit = (9/5 * cDegrees) + 32;
+    return fahrenheit;
+}
+function findEqualValue() {
+    for (var c = 200; c >= -100; c--) {
+        var f = (9/5 * c) + 32;
+        if (c == f) {
+            console.log("التساوي عند: " + c + "°C = " + f + "°F");
+            return c;
+        }
+    }
+    console.log("لم نجد قيمة متساوية");
+}
+
+findEqualValue();
